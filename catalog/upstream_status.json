@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-30T21:29:05.173712+00:00",
+  "checked_at_utc": "2026-12-07T21:56:55.231501+00:00",
   "metadata_only": true,
   "repositories": {
     "kernel-14/ReproAgent": {
@@ -15,14 +15,14 @@
       "default_branch": "main",
       "latest_push_utc": "2026-06-17T02:48:08Z",
       "stars": 9,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false
     },
     "Future-House/paper-qa": {
       "url": "https://github.com/Future-House/paper-qa",
       "default_branch": "main",
       "latest_push_utc": "2026-11-30T12:39:33Z",
-      "stars": 9714,
+      "stars": 9748,
       "open_issues": 166,
       "archived": false
     },
@@ -30,39 +30,39 @@
       "url": "https://github.com/peterdsharpe/AeroSandbox",
       "default_branch": "master",
       "latest_push_utc": "2026-10-30T20:20:43Z",
-      "stars": 1404,
-      "open_issues": 24,
+      "stars": 1411,
+      "open_issues": 25,
       "archived": false
     },
     "su2code/SU2": {
       "url": "https://github.com/su2code/SU2",
       "default_branch": "master",
-      "latest_push_utc": "2026-11-30T20:55:13Z",
-      "stars": 1871,
-      "open_issues": 127,
+      "latest_push_utc": "2026-12-07T21:03:41Z",
+      "stars": 1884,
+      "open_issues": 146,
       "archived": false
     },
     "OpenMDAO/OpenMDAO": {
       "url": "https://github.com/OpenMDAO/OpenMDAO",
       "default_branch": "master",
-      "latest_push_utc": "2026-11-30T19:22:59Z",
-      "stars": 824,
-      "open_issues": 74,
+      "latest_push_utc": "2026-12-07T20:05:31Z",
+      "stars": 830,
+      "open_issues": 72,
       "archived": false
     },
     "mdolab/dafoam": {
       "url": "https://github.com/mdolab/dafoam",
       "default_branch": "main",
-      "latest_push_utc": "2026-11-06T20:44:59Z",
-      "stars": 373,
+      "latest_push_utc": "2026-12-07T01:45:45Z",
+      "stars": 376,
       "open_issues": 16,
       "archived": false
     },
     "PyFR/PyFR": {
       "url": "https://github.com/PyFR/PyFR",
       "default_branch": "develop",
-      "latest_push_utc": "2026-11-28T06:04:31Z",
-      "stars": 588,
+      "latest_push_utc": "2026-12-07T09:20:45Z",
+      "stars": 587,
       "open_issues": 9,
       "archived": false
     },
@@ -85,24 +85,24 @@
     "RocketPy-Team/RocketPy": {
       "url": "https://github.com/RocketPy-Team/RocketPy",
       "default_branch": "master",
-      "latest_push_utc": "2026-11-30T17:36:07Z",
-      "stars": 1185,
-      "open_issues": 94,
+      "latest_push_utc": "2026-12-07T15:32:53Z",
+      "stars": 1194,
+      "open_issues": 70,
       "archived": false
     },
     "JSBSim-Team/jsbsim": {
       "url": "https://github.com/JSBSim-Team/jsbsim",
       "default_branch": "master",
-      "latest_push_utc": "2026-11-29T13:46:11Z",
-      "stars": 2376,
-      "open_issues": 59,
+      "latest_push_utc": "2026-12-01T23:45:30Z",
+      "stars": 2382,
+      "open_issues": 60,
       "archived": false
     },
     "NVIDIA/physicsnemo": {
       "url": "https://github.com/NVIDIA/physicsnemo",
       "default_branch": "main",
-      "latest_push_utc": "2026-11-30T16:42:21Z",
-      "stars": 3491,
+      "latest_push_utc": "2026-12-07T20:11:58Z",
+      "stars": 3519,
       "open_issues": 106,
       "archived": false
     },
@@ -110,7 +110,7 @@
       "url": "https://github.com/SakanaAI/AI-Scientist",
       "default_branch": "main",
       "latest_push_utc": "2025-12-19T07:46:21Z",
-      "stars": 15061,
+      "stars": 15088,
       "open_issues": 125,
       "archived": false
     },
@@ -134,16 +134,16 @@
       "url": "https://github.com/openai/mle-bench",
       "default_branch": "main",
       "latest_push_utc": "2026-04-24T17:33:44Z",
-      "stars": 1807,
-      "open_issues": 19,
+      "stars": 1813,
+      "open_issues": 20,
       "archived": false
     },
     "microsoft/agent-lightning": {
       "url": "https://github.com/microsoft/agent-lightning",
       "default_branch": "main",
       "latest_push_utc": "2026-11-26T06:47:45Z",
-      "stars": 19015,
-      "open_issues": 190,
+      "stars": 19036,
+      "open_issues": 199,
       "archived": false
     }
   }
