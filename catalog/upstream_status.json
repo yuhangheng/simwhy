@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-15T05:16:52.541084+00:00",
+  "checked_at_utc": "2026-12-21T17:57:29.353268+00:00",
   "metadata_only": true,
   "repositories": {
     "kernel-14/ReproAgent": {
       "url": "https://github.com/kernel-14/ReproAgent",
       "default_branch": "main",
       "latest_push_utc": "2026-11-30T17:39:28Z",
-      "stars": 5,
+      "stars": 6,
       "open_issues": 3,
       "archived": false
     },
@@ -22,38 +22,38 @@
       "url": "https://github.com/Future-House/paper-qa",
       "default_branch": "main",
       "latest_push_utc": "2026-12-14T21:44:07Z",
-      "stars": 9778,
-      "open_issues": 169,
+      "stars": 9805,
+      "open_issues": 171,
       "archived": false
     },
     "peterdsharpe/AeroSandbox": {
       "url": "https://github.com/peterdsharpe/AeroSandbox",
       "default_branch": "master",
       "latest_push_utc": "2026-10-30T20:20:43Z",
-      "stars": 1417,
+      "stars": 1422,
       "open_issues": 25,
       "archived": false
     },
     "su2code/SU2": {
       "url": "https://github.com/su2code/SU2",
       "default_branch": "master",
-      "latest_push_utc": "2026-12-14T21:28:43Z",
-      "stars": 1888,
-      "open_issues": 140,
+      "latest_push_utc": "2026-12-21T17:56:11Z",
+      "stars": 1900,
+      "open_issues": 148,
       "archived": false
     },
     "OpenMDAO/OpenMDAO": {
       "url": "https://github.com/OpenMDAO/OpenMDAO",
       "default_branch": "master",
-      "latest_push_utc": "2026-12-14T19:36:55Z",
-      "stars": 833,
-      "open_issues": 70,
+      "latest_push_utc": "2026-12-16T20:12:26Z",
+      "stars": 839,
+      "open_issues": 77,
       "archived": false
     },
     "mdolab/dafoam": {
       "url": "https://github.com/mdolab/dafoam",
       "default_branch": "main",
-      "latest_push_utc": "2026-12-15T03:51:55Z",
+      "latest_push_utc": "2026-12-20T14:36:13Z",
       "stars": 376,
       "open_issues": 16,
       "archived": false
@@ -61,8 +61,8 @@
     "PyFR/PyFR": {
       "url": "https://github.com/PyFR/PyFR",
       "default_branch": "develop",
-      "latest_push_utc": "2026-12-10T22:48:37Z",
-      "stars": 588,
+      "latest_push_utc": "2026-12-17T21:28:22Z",
+      "stars": 590,
       "open_issues": 7,
       "archived": false
     },
@@ -70,7 +70,7 @@
       "url": "https://github.com/opensbli/opensbli",
       "default_branch": "version3_cpc",
       "latest_push_utc": "2026-10-12T04:06:22Z",
-      "stars": 115,
+      "stars": 116,
       "open_issues": 4,
       "archived": false
     },
@@ -85,8 +85,8 @@
     "RocketPy-Team/RocketPy": {
       "url": "https://github.com/RocketPy-Team/RocketPy",
       "default_branch": "master",
-      "latest_push_utc": "2026-12-15T00:55:53Z",
-      "stars": 1199,
+      "latest_push_utc": "2026-12-21T17:21:05Z",
+      "stars": 1202,
       "open_issues": 75,
       "archived": false
     },
@@ -94,24 +94,24 @@
       "url": "https://github.com/JSBSim-Team/jsbsim",
       "default_branch": "master",
       "latest_push_utc": "2026-12-13T15:06:44Z",
-      "stars": 2393,
-      "open_issues": 58,
+      "stars": 2410,
+      "open_issues": 62,
       "archived": false
     },
     "NVIDIA/physicsnemo": {
       "url": "https://github.com/NVIDIA/physicsnemo",
       "default_branch": "main",
-      "latest_push_utc": "2026-12-14T23:55:31Z",
-      "stars": 3574,
-      "open_issues": 143,
+      "latest_push_utc": "2026-12-21T04:15:37Z",
+      "stars": 4387,
+      "open_issues": 167,
       "archived": false
     },
     "SakanaAI/AI-Scientist": {
       "url": "https://github.com/SakanaAI/AI-Scientist",
       "default_branch": "main",
       "latest_push_utc": "2026-12-09T09:56:06Z",
-      "stars": 15126,
-      "open_issues": 123,
+      "stars": 15164,
+      "open_issues": 124,
       "archived": false
     },
     "cmudrc/agent-mcp": {
@@ -134,16 +134,16 @@
       "url": "https://github.com/openai/mle-bench",
       "default_branch": "main",
       "latest_push_utc": "2026-12-09T12:26:56Z",
-      "stars": 1817,
-      "open_issues": 20,
+      "stars": 1826,
+      "open_issues": 25,
       "archived": false
     },
     "microsoft/agent-lightning": {
       "url": "https://github.com/microsoft/agent-lightning",
       "default_branch": "main",
-      "latest_push_utc": "2026-12-09T03:24:02Z",
-      "stars": 19111,
-      "open_issues": 201,
+      "latest_push_utc": "2026-12-18T09:05:25Z",
+      "stars": 19128,
+      "open_issues": 204,
       "archived": false
     }
   }
